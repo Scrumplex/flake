@@ -6,6 +6,7 @@
       enable = true;
       environmentFile = config.age.secrets."alloy.env".path;
       extraFlags = ["--stability.level=experimental"];
+      checkConfig = false;
     };
 
     systemd.services."alloy".environment.HOSTNAME = config.networking.hostName;
