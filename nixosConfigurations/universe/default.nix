@@ -1,18 +1,7 @@
-{
-  lib',
-  self,
-  ...
-}: let
-  inherit (builtins) attrValues;
-in {
+{lib', ...}: {
   flake.nixosConfigurations = lib'.mkHost {
     hostName = "universe";
     modules = [
-      (lib'.mkDeploy {
-        targetHost = "scrumplex.net";
-        extraFlags = ["--verbose" "--print-build-logs" "--use-substitutes"];
-      })
-
       ../common/podman.nix
       ../common/server.nix
       ../common/upgrade.nix

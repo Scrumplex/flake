@@ -1,18 +1,7 @@
-{
-  lib',
-  self,
-  ...
-}: let
-  inherit (builtins) attrValues;
-in {
+{lib', ...}: {
   flake.nixosConfigurations = lib'.mkHost {
     hostName = "galileo";
     modules = [
-      (lib'.mkDeploy {
-        targetHost = "root@galileo.sefa.cloud";
-        extraFlags = ["--verbose" "--print-build-logs"];
-      })
-
       ./configuration.nix
     ];
   };

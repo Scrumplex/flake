@@ -72,7 +72,6 @@
     flake-parts.lib.mkFlake {inherit inputs;} {
       imports = [
         inputs.git-hooks.flakeModule
-        ./flakeDeploy.nix
 
         ./lib
         ./pkgs
