@@ -14,6 +14,8 @@
 
       just
 
+      nh
+
       dig
       lsof
       nload
