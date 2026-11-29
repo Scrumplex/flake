@@ -25,14 +25,6 @@
         ls = "eza"; # note: we rely on the alias created by eza
       };
 
-      functions.systemctl = ''
-        if contains -- --user $argv
-            command systemctl $argv
-        else
-            sudo systemctl $argv
-        end
-      '';
-
       plugins = with pkgs.fishPlugins; [
         {
           name = "autopair.fish";
