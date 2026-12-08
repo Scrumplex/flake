@@ -14,7 +14,10 @@
     pkgs,
     ...
   }: {
-    home.sessionVariables."SSH_AUTH_SOCK" = "${config.home.homeDirectory}/.bitwarden-ssh-agent.sock";
+    home.sessionVariables = {
+      "SSH_AUTH_SOCK" = "${config.home.homeDirectory}/.bitwarden-ssh-agent.sock";
+      "SECURE_KEY_CONTAINER_BACKEND" = "mlock"; # See https://github.com/bitwarden/clients/issues/21661
+    };
 
     xdg.autostart.entries = [
       "${pkgs.bitwarden-desktop}/share/applications/bitwarden.desktop"
