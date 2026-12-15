@@ -33,6 +33,7 @@ in {
   "nix/modules/machines/galileo/syncthing/key.pem.age".publicKeys = galileo ++ scrumplex;
   "nix/modules/machines/galileo/wifi/Beehive.psk.age".publicKeys = galileo ++ scrumplex;
   "nix/modules/machines/galileo/wireguard/wg-scrumplex.key.age".publicKeys = galileo ++ scrumplex;
+  "nix/modules/machines/universe/gotosocial/env.age".publicKeys = universe ++ scrumplex;
   "nix/modules/machines/universe/lgtm/alloy/alloy-htaccess.age".publicKeys = universe ++ scrumplex;
   "nix/modules/machines/universe/lgtm/grafana/client-secret.age".publicKeys = scrumplex ++ universe;
   "nix/modules/machines/universe/lgtm/grafana/secret-key.age".publicKeys = scrumplex ++ universe;
