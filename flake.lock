@@ -472,17 +472,17 @@
     },
     "nixpkgs-fork-traefik": {
       "locked": {
-        "lastModified": 1771008912,
-        "narHash": "sha256-gf2AmWVTs8lEq7z/3ZAsgnZDhWIckkb+ZnAo5RzSxJg=",
+        "lastModified": 1797685109,
+        "narHash": "sha256-dAhbDk8l1PyXbjjCgLumsqV/+BdhqeI6sPf1JmewiUs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a82ccc39b39b621151d6732718e3e250109076fa",
+        "rev": "f361b300eaab5edf9d2a9aa96c7b63c949714be4",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a82ccc39b39b621151d6732718e3e250109076fa",
+        "rev": "f361b300eaab5edf9d2a9aa96c7b63c949714be4",
         "type": "github"
       }
     },
