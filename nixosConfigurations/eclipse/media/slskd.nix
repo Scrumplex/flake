@@ -23,7 +23,10 @@
     };
   };
 
-  systemd.services."slskd".unitConfig.RequiresMountsFor = ["/media"];
+  systemd.services."slskd" = {
+    unitConfig.RequiresMountsFor = ["/media"];
+    serviceConfig.Slice = "fun.slice";
+  };
 
   services.traefik.dynamic.files."slskd".settings.http = {
     routers.slskd = {

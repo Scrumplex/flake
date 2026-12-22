@@ -23,7 +23,10 @@
     credentialsFile = config.age.secrets."transmission-creds.json".path;
   };
 
-  systemd.services."transmission".unitConfig.RequiresMountsFor = ["/media"];
+  systemd.services."transmission" = {
+    unitConfig.RequiresMountsFor = ["/media"];
+    serviceConfig.Slice = "fun.slice";
+  };
 
   services.traefik.dynamic.files."torrent".settings.http = {
     routers.torrent = {

@@ -19,6 +19,7 @@
 
   systemd.services = lib.genAttrs ["radarr" "sonarr" "prowlarr" "seerr"] (_: {
     unitConfig.RequiresMountsFor = ["/media"];
+    serviceConfig.Slice = "fun.slice";
   });
 
   services.traefik.dynamic.files."servarr".settings.http = {

@@ -12,6 +12,10 @@
         start = 30000;
         interval = 2767;
       };
+      fwmark = {
+        start = 10000;
+        interval = 20000;
+      };
     };
   };
 }

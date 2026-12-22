@@ -47,7 +47,10 @@ in {
     ];
   };
 
-  systemd.services.sabnzbd.unitConfig.RequiresMountsFor = ["/media"];
+  systemd.services."sabnzbd" = {
+    unitConfig.RequiresMountsFor = ["/media"];
+    serviceConfig.Slice = "fun.slice";
+  };
 
   services.traefik.dynamic.files."sabnzbd".settings.http = {
     routers.sabnzbd = {
