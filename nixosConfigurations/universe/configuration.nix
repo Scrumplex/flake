@@ -24,7 +24,6 @@
     fpConfig.flake.modules.nixos.machine-universe
     fpConfig.flake.modules.nixos.netcup-vps
 
-    inputs.srvos.nixosModules.server
     inputs.srvos.nixosModules.mixins-systemd-boot
   ];
 
@@ -42,7 +41,6 @@
     repokeyPasswordFile = config.age.secrets.borgbase_repokey.path;
   };
   srvos.boot.consoles = ["tty0"];
-  srvos.update-diff.enable = false;
 
   networking = {
     hostName = "universe";

@@ -16,10 +16,7 @@
     fpConfig.flake.modules.nixos."machine-dyson"
 
     inputs.nixos-hardware.nixosModules.framework-12th-gen-intel
-    inputs.srvos.nixosModules.desktop
   ];
-
-  srvos.update-diff.enable = false;
 
   hardware.facter = {
     reportPath = ./facter.json;
