@@ -7,11 +7,9 @@
       ../common/desktop/evolution.nix
       ../common/desktop/fonts.nix
       ../common/desktop/gtk
-      ../common/desktop/image-viewer.nix
       ../common/desktop/inhibridge.nix
       ../common/desktop/keyring.nix
       ../common/desktop/orca-slicer.nix
-      ../common/desktop/portfolio-performance.nix
       ../common/desktop/qt
       ../common/home.nix
       ../common/misc.nix
