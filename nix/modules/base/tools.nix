@@ -15,6 +15,8 @@
       just
 
       nh
+      dix
+      rom
 
       dig
       lsof
@@ -35,6 +37,8 @@
       p7zip
       unzip
       zip
+
+      sshfs
 
       vimv-rs
     ];
