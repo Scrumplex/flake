@@ -20,6 +20,8 @@
     inputs.srvos.nixosModules.desktop
   ];
 
+  srvos.update-diff.enable = false;
+
   hardware.facter = {
     reportPath = ./facter.json;
     detected.dhcp.enable = false;

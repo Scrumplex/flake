@@ -42,6 +42,7 @@
     repokeyPasswordFile = config.age.secrets.borgbase_repokey.path;
   };
   srvos.boot.consoles = ["tty0"];
+  srvos.update-diff.enable = false;
 
   networking = {
     hostName = "universe";
