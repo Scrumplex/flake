@@ -8,7 +8,6 @@
     ./channel-notifier.nix
     ./disks.nix
     ./honeylinks-website.nix
-    ./murmur.nix
     ./postgres.nix
     ./renovate.nix
     ./scrumplex-website.nix

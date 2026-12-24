@@ -60,7 +60,6 @@ in {
   "secrets/universe/id_borgbase.age".publicKeys = scrumplex ++ universe;
   "secrets/universe/borgbase_repokey.age".publicKeys = scrumplex ++ universe;
   "secrets/universe/channel-notifier.env.age".publicKeys = scrumplex ++ universe;
-  "secrets/universe/murmur.env.age".publicKeys = scrumplex ++ universe;
   "secrets/universe/renovate.env.age".publicKeys = scrumplex ++ universe;
   "secrets/universe/scrumplex-x.htaccess.age".publicKeys = scrumplex ++ universe;
   "secrets/universe/searx.env.age".publicKeys = scrumplex ++ universe;
