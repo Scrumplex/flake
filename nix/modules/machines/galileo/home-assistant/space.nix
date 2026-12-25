@@ -4,6 +4,7 @@
       {
         resource = "https://status.chaospott.de/status.json";
         method = "GET";
+        scan_interval = 300;
         binary_sensor = [
           {
             name = "Chaospott Aerie Door";
