@@ -19,6 +19,7 @@ in {
   "nix/modules/class/desktop/music/beets-secrets.yaml.age".publicKeys = andromeda ++ dyson ++ scrumplex;
   "nix/modules/class/desktop/music/listenbrainz-token.age".publicKeys = andromeda ++ dyson ++ scrumplex;
   "nix/modules/extensions/traefik/hetzner-api-token.env.age".publicKeys = scrumplex ++ eclipse ++ galileo ++ universe;
+  "nix/modules/machines/dyson/beszel/env.age".publicKeys = scrumplex ++ dyson;
   "nix/modules/machines/dyson/syncthing/cert.age".publicKeys = scrumplex ++ dyson;
   "nix/modules/machines/dyson/syncthing/key.age".publicKeys = scrumplex ++ dyson;
   "nix/modules/machines/eclipse/wg-fun.key.age".publicKeys = scrumplex ++ eclipse;
