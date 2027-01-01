@@ -23,6 +23,7 @@ in {
   "nix/modules/machines/dyson/syncthing/cert.age".publicKeys = scrumplex ++ dyson;
   "nix/modules/machines/dyson/syncthing/key.age".publicKeys = scrumplex ++ dyson;
   "nix/modules/machines/eclipse/wg-fun.key.age".publicKeys = scrumplex ++ eclipse;
+  "nix/modules/machines/eclipse/yggdrasil/private.pem.age".publicKeys = scrumplex ++ eclipse;
   "nix/modules/machines/galileo/asf/asf-bot1.json.age".publicKeys = galileo ++ scrumplex;
   "nix/modules/machines/galileo/asf/asf-bot2.json.age".publicKeys = galileo ++ scrumplex;
   "nix/modules/machines/galileo/asf/asf-ipc-passwd.age".publicKeys = galileo ++ scrumplex;
@@ -42,6 +43,7 @@ in {
   "nix/modules/machines/universe/lgtm/grafana/smtp-password.age".publicKeys = scrumplex ++ universe;
   "nix/modules/machines/universe/pds/pds.env.age".publicKeys = universe ++ scrumplex;
   "nix/modules/machines/universe/pocket-id/encryption-key.age".publicKeys = universe ++ scrumplex;
+  "nix/modules/machines/universe/yggdrasil/private.pem.age".publicKeys = scrumplex ++ universe;
   "nix/modules/extensions/monitoring/alloy.env.age".publicKeys = universe ++ eclipse ++ galileo ++ scrumplex;
 
   "nixosConfigurations/eclipse/hetzner-api-token.env.age".publicKeys = scrumplex ++ eclipse;
