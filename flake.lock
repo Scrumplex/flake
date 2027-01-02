@@ -470,6 +470,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-fork-pounce": {
+      "locked": {
+        "lastModified": 1798655289,
+        "narHash": "sha256-7hyHIEyIBobF9vPCiCz0CvRuie7GCwJ8imdrTYY1RV4=",
+        "owner": "Scrumplex",
+        "repo": "nixpkgs",
+        "rev": "655f4522aa5058c77d225697d5698c2df08cef60",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Scrumplex",
+        "ref": "nixos/pounce/init",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-fork-traefik": {
       "locked": {
         "lastModified": 1771008912,
@@ -619,6 +635,7 @@
         "nix-minecraft": "nix-minecraft",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-fork-pounce": "nixpkgs-fork-pounce",
         "nixpkgs-fork-traefik": "nixpkgs-fork-traefik",
         "nixpkgs-xr": "nixpkgs-xr",
         "nixvim": "nixvim",

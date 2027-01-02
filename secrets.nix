@@ -43,6 +43,8 @@ in {
   "nix/modules/machines/universe/lgtm/grafana/smtp-password.age".publicKeys = scrumplex ++ universe;
   "nix/modules/machines/universe/pds/pds.env.age".publicKeys = universe ++ scrumplex;
   "nix/modules/machines/universe/pocket-id/encryption-key.age".publicKeys = universe ++ scrumplex;
+  "nix/modules/machines/universe/pounce/cert.pem.age".publicKeys = scrumplex ++ universe;
+  "nix/modules/machines/universe/pounce/certfp.pem.age".publicKeys = scrumplex ++ universe;
   "nix/modules/machines/universe/yggdrasil/private.pem.age".publicKeys = scrumplex ++ universe;
   "nix/modules/extensions/monitoring/alloy.env.age".publicKeys = universe ++ eclipse ++ galileo ++ scrumplex;
 
