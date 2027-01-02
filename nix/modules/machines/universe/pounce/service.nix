@@ -1,4 +1,6 @@
-{inputs, ...}: {
+{inputs, ...}: let
+  fqdn = "irc.scrumplex.net";
+in {
   flake.modules.nixos."machine-universe" = {config, ...}: {
     imports = ["${inputs.nixpkgs-fork-pounce}/nixos/modules/services/networking/pounce/default.nix"];
 
@@ -10,8 +12,9 @@
 
     documentation.nixos.enable = false;
 
-    age.secrets."pounce-cert.pem".file = ./cert.pem.age;
     age.secrets."pounce-certfp.pem".file = ./certfp.pem.age;
+
+    security.acme.certs."${fqdn}".reloadServices = map (name: "pounce-${name}.service") (builtins.attrNames config.services.pounce.instances);
 
     services.pounce = {
       enable = true;
@@ -20,7 +23,7 @@
         openFirewall = true;
 
         settings = {
-          local-host = "scrumplex.net";
+          local-host = fqdn;
           host = "irc.libera.chat";
           join = [
             "#nixos"
@@ -29,8 +32,8 @@
           real = "Sefa Eyeoglu";
 
           # TLS listen
-          local-cert = config.age.secrets."pounce-cert.pem".path;
-          local-priv = config.age.secrets."pounce-cert.pem".path;
+          local-cert = "/var/lib/acme/${fqdn}/cert.pem";
+          local-priv = "/var/lib/acme/${fqdn}/key.pem";
 
           # mTLS for clients
           local-ca = builtins.path {
